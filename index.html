@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Remodel estimator on AI Connect</title>
+    <meta name="description" content="Ask what a remodeling job may cost. Your own AI picks the work, and this site's code sets the price." />
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>What would it cost to remodel?</h1>
+        <p>Describe the job. Your AI picks the work, and this site’s code sets every price.</p>
+        <p class="sample">Demo with invented sample prices. Not a quote.</p>
+      </header>
+      <p id="connection" role="status"></p>
+      <section class="talk" aria-label="Conversation">
+        <div id="conversation" aria-live="polite"></div>
+        <div id="suggestions">
+          <button type="button">Refinish 400 sq ft of hardwood and paint 900 sq ft of walls</button>
+          <button type="button">Replace one toilet and one bathroom vanity</button>
+          <button type="button">How much is a new roof?</button>
+        </div>
+        <form id="ask">
+          <label for="question">Your project</label>
+          <div class="row">
+            <input id="question" autocomplete="off" dir="auto" />
+            <button id="send" type="submit">Ask</button>
+          </div>
+        </form>
+      </section>
+      <section class="estimate" aria-label="Estimate">
+        <h2>Estimate sheet</h2>
+        <div id="sheet"><p>The priced lines appear here after your first question.</p></div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "name": "aiconnect-remodel-estimator",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "A remodeling estimate chat on AI Connect. The visitor's model picks the work, the MCP server sets every price, and the page checks each amount in the answer.",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "dev": "vite --port 4630 --strictPort",
+    "build": "tsc && vite build",
+    "preview": "vite preview --port 4630 --strictPort",
+    "typecheck": "tsc",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "check": "npm run typecheck && npm test && vite build",
+    "eval": "node evals/run.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@tensorpass/aiconnect": "0.1.30",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.6"
+  }
+}
